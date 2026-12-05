@@ -1,0 +1,6 @@
+<resources>
+  <style name="InkTheme" parent="InkBase">
+    <item name="android:windowSplashScreenBackground">#10151D</item>
+    <item name="android:windowSplashScreenAnimatedIcon">@drawable/ink_icon</item>
+  </style>
+</resources>

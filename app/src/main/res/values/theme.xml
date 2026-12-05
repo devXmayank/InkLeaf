@@ -1,0 +1,8 @@
+<resources>
+  <style name="InkBase" parent="@android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:windowFullscreen">true</item>
+    <item name="android:windowBackground">@drawable/launch_background</item>
+    <item name="android:navigationBarColor">#10151D</item>
+  </style>
+  <style name="InkTheme" parent="InkBase"/>
+</resources>
